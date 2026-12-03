@@ -69,9 +69,17 @@ La couleur et le texte permettent ensemble de reconnaître immédiatement le ré
 
 Tous les membres de l’équipe doivent respecter la palette, les typographies, les formes et le style des icônes. Les nouveaux éléments graphiques doivent s’intégrer à l’identité existante sans ajouter de détails ou de couleurs inutiles.
 
+### 9. Animation
+
+### Sélection d’un geste
+
+![Animation de sélection](assets/selection.webp)
+
+Lorsqu’un joueur sélectionne Attaque, Parade ou Feinte, la carte choisie s’agrandit et son contour doré devient lumineux. Les autres cartes s’assombrissent pour mettre en évidence le choix. Cette capture illustre l’état sélectionné.
+
 ## Identité sonore
 
-### 9. Ambiance et effets sonores
+### 10. Ambiance et effets sonores
 
 Le son complète l’univers médiéval et royal du duel. La musique installe une atmosphère solennelle, tandis que les effets de résultat distinguent la victoire de la défaite.
 
@@ -99,7 +107,31 @@ Fanfare de célébration à déclencher lorsque le joueur remporte le duel.
 
 Signal musical à déclencher lorsque le joueur perd le duel.
 
-### 10. Règles d’intégration sonore
+#### Scan du code QR et rejoindre la partie
+
+**Dramatic Tension Drums**
+
+[Écouter l’effet sonore](assets/dramatic-tension-drums.m4a)
+
+Déclenché lorsqu’un joueur scanne le code QR et rejoint la partie. Il installe une ambiance de tension et annonce son arrivée.
+
+#### Sélection d’un geste
+
+**UI Sound Effect**
+
+[Écouter l’effet sonore](assets/ui-sound-effect.m4a)
+
+Déclenché lorsqu’un joueur sélectionne Attaque, Parade ou Feinte. Il confirme la sélection.
+
+#### Avant la révélation des choix
+
+**Drum Roll — Sound Effect**
+
+[Écouter l’effet sonore](assets/drum-roll-sound-effect.mp3)
+
+Déclenché avant la révélation des choix pour créer du suspense.
+
+### 11. Règles d’intégration sonore
 
 - Maintenir la musique de fond moins forte que les effets.
 - Jouer chaque effet de résultat une seule fois, au moment de l’affichage de l’écran correspondant.
