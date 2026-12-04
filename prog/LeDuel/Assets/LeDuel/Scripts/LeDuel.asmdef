@@ -1,0 +1,19 @@
+{
+    "name": "LeDuel",
+    "rootNamespace": "LeDuel",
+    "references": [
+        "Splatter.Pmc",
+        "Splatter.Pmc.Core",
+        "UnityEngine.UI",
+        "Unity.Newtonsoft.Json"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

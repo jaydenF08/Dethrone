@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#120c0e">
+<title>Le Duel — manette</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="controller.js"></script>
+</head>
+<body>
+
+<div id="status" class="status" data-s="connecting">Connexion au jeu…</div>
+
+<header class="titre"><img src="img/header.png" alt="Le Duel"></header>
+
+<!-- Écran 1 : choisir une action -->
+<main id="choose" class="screen">
+  <div class="banniere"><img src="img/banniere.png" alt=""><span>Choisissez votre action</span></div>
+  <div class="cartes">
+    <button class="carte" data-choice="attaque" type="button"><img src="img/attaque.png" alt="Attaque"></button>
+    <button class="carte" data-choice="parade" type="button"><img src="img/parade.png" alt="Parade"></button>
+    <button class="carte" data-choice="feinte" type="button"><img src="img/feinte.png" alt="Feinte"></button>
+  </div>
+  <button id="confirm" class="bouton" type="button" disabled><img src="img/confirmer.png" alt="Confirmer"></button>
+</main>
+
+<!-- Écran 2 : l'ordinateur choisit -->
+<main id="reveal" class="screen" hidden>
+  <div class="banniere"><img src="img/banniere.png" alt=""><span>L'ordinateur choisit…</span></div>
+  <div class="duel">
+    <figure><img id="reveal-player" src="img/attaque.png" alt=""><figcaption>Vous</figcaption></figure>
+    <b class="vs">VS</b>
+    <figure><div class="mystere">?</div><figcaption>Ordinateur</figcaption></figure>
+  </div>
+</main>
+
+<!-- Écran 3 : résultat -->
+<main id="result" class="screen" hidden>
+  <img id="plate" class="plaque" src="img/victoire.png" alt="">
+  <p id="explain" class="explication"></p>
+  <div class="duel petit">
+    <figure><img id="res-player" src="img/attaque.png" alt=""><figcaption>Vous</figcaption></figure>
+    <b class="vs">VS</b>
+    <figure><img id="res-cpu" src="img/parade.png" alt=""><figcaption>Ordinateur</figcaption></figure>
+  </div>
+  <button id="replay" class="bouton" type="button"><img src="img/rejouer.png" alt="Rejouer"></button>
+</main>
+
+<footer id="score" class="score">Vous 0 – 0 Ordinateur</footer>
+
+</body>
+</html>
